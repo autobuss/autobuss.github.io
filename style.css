@@ -47,14 +47,31 @@ header a:hover {
     color: #81b8e7;
 }
 
+.wstep-top:hover {
+    color:#fff
+}
+
+.wstep-top {
+    text-align: left;
+    font-size: 12px;
+    text-decoration: underline;
+    text-decoration-color:#0b5394;
+}
+
 .wstep {
     background-image: url("cziki2-bg.jpg");
     background-position: top ;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    background-size: 1000px 428px;
+    background-size: 1000px 440px;
     padding: 40px;
     color: #fff;
+    text-align: right;
+}
+
+.wstep-bottom {
+    margin-top: 40px;
+    font-size: 12px;
     text-align: right;
 }
 
@@ -101,12 +118,6 @@ h1 span {
     font-size: 14px;
 }
 
-.wstep-bottom {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 40px;
-    font-size: 12px;
-}
 
 .grid {
     display: grid;
@@ -144,11 +155,14 @@ h2 {
     grid-template-columns: 1fr 1fr;
     gap: 10px;
 }
-
 .projekty-tlo {
     background: #111;
     color: #fff;
     padding: 15px;
+    padding-bottom: 25px;
+    position: relative;
+    overflow: hidden;
+
 }
 
 .wide {
@@ -159,6 +173,28 @@ h2 {
     height: 80px;
     font-size: 24px;
     font-weight: bold;
+}
+
+.baton { /*xddd */
+    color: #fff;
+    background-color: #000037;
+    border: none;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 0 15px;
+    padding-top: 1px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background-color 0.2s ease;
+    line-height: 2.5;
+}
+
+.baton:hover {
+    background-color: #111;
 }
 
 /* 02. */
