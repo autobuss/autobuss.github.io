@@ -19,6 +19,16 @@ body {
     margin: 0 auto;
 }
 
+.guma {
+    color: #0b5394;
+}
+
+.guma:hover{
+    color: #fff;
+    cursor:pointer;
+    text-decoration: underline;
+}
+
 .limonka {
     color: #0b5394;
 }
@@ -35,7 +45,7 @@ body {
     color: #fff;
     text-shadow:
     1px 1px 2px rgb(50, 126, 226),
-    0 0 1#000037,
+    0 0 1em #000037,
     0 0 0.2em #000037;
 }
 
@@ -128,8 +138,13 @@ h1 span {
     padding: 35px;
 }
 
-.light {
+.lighter-light {
     background: #E6E6E6;
+    color: #111;
+}
+
+.light {
+    background: #d5d5d5;
     color: #111;
 }
 
